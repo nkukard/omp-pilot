@@ -2079,7 +2079,7 @@
 		"@types/node": "^26.6.11",
 		"@types/vscode": "1.140.0",
 		"@vscode-elements/elements": "2.5.1",
-		"@vscode/test-electron": "^3.1.0",
+		"@vscode/test-electron": "^4.0.0",
 		"@vscode/vsce": "^4.1.1",
 		"esbuild": "^0.28.2",
 		"highlight.js": "^11.12.0",
